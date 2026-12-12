@@ -6,7 +6,7 @@
     </linearGradient>
   </defs>
   <rect x="8" y="24" width="96" height="96" rx="26" fill="url(#g)"/>
-  <text x="56" y="99" text-anchor="middle" font-family="'Plus Jakarta Sans','Segoe UI',Arial,sans-serif" font-weight="800" font-size="62" fill="#fff">B</text>
+  <text x="56" y="99" text-anchor="middle" font-family="'Plus Jakarta Sans','Segoe UI',Arial,sans-serif" font-weight="800" font-size="62" fill="#fff">N</text>
   <!-- Gorrito de Santa -->
   <g transform="rotate(-14 40 40)">
     <path d="M12 46 C20 18 46 4 70 14 C78 18 81 28 78 38 L68 33 C66 26 60 24 55 26 C42 31 38 40 38 46 Z" fill="#dc2626"/>

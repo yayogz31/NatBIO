@@ -1,5 +1,5 @@
 /**
- * BIOFLEX — Tema navideño (temporal)
+ * NATBIO — Tema navideño (temporal)
  * 1. Nieve ligera en <canvas> (se pausa si la pestaña no está visible)
  * 2. Luces de guirnalda con colores y retrasos aleatorios
  * 3. Cuenta regresiva a Navidad
